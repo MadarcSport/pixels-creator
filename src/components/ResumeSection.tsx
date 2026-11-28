@@ -3,8 +3,8 @@ import "./ResumeSection.css";
 const resumeThumbnailUrl =
   "https://res.cloudinary.com/db7i9febj/image/upload/v1795561006/ResumeMarcTOUBIATINY_jmhikw.jpg";
 
-// Add your PDF to public/resume/Marc-Toubia-Resume.pdf.
-const resumePdfUrl = `${import.meta.env.BASE_URL}resume/Marc-Toubia-Resume.pdf`;
+// PDF is served from public/Marc-Toubia-Resume.pdf.
+const resumePdfUrl = `${import.meta.env.BASE_URL}Marc-Toubia-Resume.pdf`;
 
 export function ResumeSection() {
   return (
