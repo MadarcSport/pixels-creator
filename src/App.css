@@ -1116,6 +1116,14 @@ main {
   font-style: normal;
 }
 
+.footer-socials {
+  display: flex;
+  flex-basis: 100%;
+  align-items: center;
+  gap: 0.9rem;
+  padding-top: 0.2rem;
+}
+
 .footer-contact-item {
   display: flex;
   align-items: center;
@@ -1156,6 +1164,28 @@ main {
 .footer-icon svg {
   width: 1.15rem;
   height: 1.15rem;
+}
+
+.footer-icon-linkedin {
+  border-color: #0a66c2;
+  color: #ffffff;
+  background: #0a66c2;
+}
+
+.footer-icon-malt {
+  border-color: #ffffff;
+  color: #e53935;
+  background: #ffffff;
+}
+
+.footer-social-link:hover .footer-icon-linkedin {
+  border-color: #0b5bb0;
+  background: #0b5bb0;
+}
+
+.footer-social-link:hover .footer-icon-malt {
+  border-color: #f2f2f2;
+  background: #f2f2f2;
 }
 
 .footer-contact a:hover {
@@ -1205,6 +1235,12 @@ main {
     flex-direction: column;
     width: 100%;
     gap: 1.25rem;
+  }
+
+  .footer-socials {
+    flex-basis: auto;
+    width: auto;
+    padding-top: 0;
   }
 
   .video-banner {
