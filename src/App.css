@@ -272,7 +272,10 @@ main {
 
 .button.primary {
   color: #1d1110;
-  background: linear-gradient(135deg, #f74701, #ffd79c);
+  /* background: linear-gradient(135deg, #f74701, #ffd79c); */
+  background: linear-gradient(130deg, #b1ebf8, #0261af 58%, #051728);
+  /* background: linear-gradient(135deg, #ff7802, #ffd79c); */
+  box-shadow: 0 8px 18px -12px rgba(253, 172, 2, 0.85);
 }
 
 .button.secondary {

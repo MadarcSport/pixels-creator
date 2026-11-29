@@ -38,7 +38,9 @@
 .material-showcase-mode-button[aria-selected="true"] {
   color: #1e1c16;
   background: linear-gradient(130deg, #ffd475, #fdac02 58%, #e68d00);
+  /* background: linear-gradient(130deg, #b1ebf8, #0261af 58%, #051728); */
   box-shadow: 0 8px 18px -12px rgba(253, 172, 2, 0.85);
+  /* box-shadow: 0 8px 18px -12px rgba(27, 178, 248, 0.85); */
 }
 
 .material-showcase-mode-button:focus-visible {
