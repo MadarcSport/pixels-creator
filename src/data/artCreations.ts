@@ -14,7 +14,7 @@ export interface ArtCreation {
 export const artCreations: ArtCreation[] = [
   {
     id: "roundy-fridge",
-    title: "Roundy",
+    title: "Refrigerator Concept",
     category: "Refrigerator concept",
     description:
       "An original refrigerator concept for the home, shaped around rounded forms rather than sharp corners. Roundy reimagines a familiar appliance as a playful design object, giving an everyday essential a distinctive personality.",

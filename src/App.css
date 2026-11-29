@@ -575,8 +575,21 @@ main {
   margin: 0.75rem 0 1rem;
   font-size: clamp(1.5rem, 3vw, 2.5rem);
   /* font-size: clamp(2rem, 4vw, 3.5rem); */
-  line-height: 0.92;
+  /* line-height: 0.92; */
+  line-height: 1.1;
   letter-spacing: -0.07em;
+}
+
+.featured-project-copy .ecommerce-role-title {
+  color: rgba(253, 172, 2, 0.85);
+}
+
+.featured-project-copy .threejs-preview-title {
+  color: rgba(253, 172, 2, 0.85);
+}
+
+.featured-project-copy #featured-project-title {
+  color: #fdac02;
 }
 
 .project-summary {
@@ -1156,7 +1169,8 @@ main {
   width: 2.5rem;
   height: 2.5rem;
   border: 1px solid rgba(253, 172, 2, 0.2);
-  border-radius: 0.8rem;
+  /* border-radius: 0.8rem; */
+  border-radius: 50%;
   color: #fdac02;
   background: rgba(253, 172, 2, 0.06);
 }

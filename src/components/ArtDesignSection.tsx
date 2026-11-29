@@ -25,13 +25,12 @@ export function ArtDesignSection() {
     >
       <div className="art-design-heading">
         <div>
-          <span className="eyebrow">Original creations</span>
           <h2 id="art-design-title">3D art & product design</h2>
         </div>
       </div>
 
       <div className="art-design-collection">
-        {artCreations.map((creation, index) => (
+        {artCreations.map((creation) => (
           <article
             className="art-design-card"
             key={creation.id}
@@ -46,25 +45,19 @@ export function ArtDesignSection() {
                   decoding="async"
                 />
               </div>
-              <figcaption>
-                <span>
-                  {creation.title} / {creation.category}
-                </span>
-                <span>3D concept</span>
-              </figcaption>
             </figure>
 
             <div className="art-design-copy">
-              <div className="art-design-meta">
-                <span className="eyebrow">{creation.category}</span>
-                <span
-                  className="art-design-number"
-                  aria-label={`Creation ${index + 1}`}
-                >
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-              </div>
-              <h3 id={`${creation.id}-title`}>{creation.title}</h3>
+              <h3
+                id={`${creation.id}-title`}
+                className={
+                  creation.title === "Refrigerator Concept"
+                    ? "art-design-title-highlight"
+                    : undefined
+                }
+              >
+                {creation.title}
+              </h3>
               {creation.subtitle && (
                 <p className="art-design-subtitle">{creation.subtitle}</p>
               )}

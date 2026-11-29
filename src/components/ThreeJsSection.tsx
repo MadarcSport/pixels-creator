@@ -91,18 +91,6 @@ export function ThreeJsSection({ preview = false }: ThreeJsSectionProps) {
                   allowFullScreen
                 />
               )}
-              <span className="visual-label">
-                {activeProject.title === "Quantum Pulse"
-                  ? "INTERACTIVE / 3D"
-                  : "LIVE PROJECT PREVIEW"}
-              </span>
-              <span
-                className="visual-index"
-                aria-live="polite"
-                aria-atomic="true"
-              >
-                {String(activeProjectIndex + 1).padStart(2, "0")} — FEATURED
-              </span>
               <button
                 className="carousel-arrow carousel-arrow-previous"
                 type="button"
@@ -123,10 +111,11 @@ export function ThreeJsSection({ preview = false }: ThreeJsSectionProps) {
           )}
         </div>
         <div className="featured-project-copy">
-          <span className="eyebrow">
-            {preview ? "Interactive 3D experiments" : "Featured project"}
-          </span>
-          <h3 id="featured-project-title" aria-live="polite">
+          <h3
+            id="featured-project-title"
+            className={preview ? "threejs-preview-title" : undefined}
+            aria-live="polite"
+          >
             {preview
               ? "Exploring the possibilities of 3D on the web"
               : activeProject.title}

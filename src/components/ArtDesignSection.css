@@ -113,6 +113,10 @@
   letter-spacing: -0.07em;
 }
 
+.art-design-title-highlight {
+  color: #fd8a00;
+}
+
 .art-design-subtitle {
   margin: 0 0 1rem;
   font-size: clamp(1.15rem, 2vw, 1.4rem);

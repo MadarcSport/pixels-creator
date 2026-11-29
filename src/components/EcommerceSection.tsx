@@ -110,14 +110,6 @@ export function EcommerceSection({ preview = false }: EcommerceSectionProps) {
                   event.currentTarget.style.display = "none";
                 }}
               />
-              <span className="visual-label">PRODUCT DEVELOPMENT</span>
-              <span
-                className="visual-index"
-                aria-live="polite"
-                aria-atomic="true"
-              >
-                {String(activeProductIndex + 1).padStart(2, "0")} — PRODUCT
-              </span>
               <button
                 className="carousel-arrow carousel-arrow-previous"
                 type="button"
@@ -138,8 +130,7 @@ export function EcommerceSection({ preview = false }: EcommerceSectionProps) {
           )}
         </div>
         <div className="featured-project-copy">
-          <span className="eyebrow">Ecommerce · end-to-end product work</span>
-          <h3>Product developer</h3>
+          <h3 className="ecommerce-role-title">Product developer</h3>
           <ProjectSummary collapsible={preview}>
             Designed products, developed and patented the ideas, found factories
             to manufacture them, and brought them to market—with Amazon FBA and
