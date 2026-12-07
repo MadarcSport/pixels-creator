@@ -673,8 +673,8 @@ main {
 
 .github-button svg {
   display: block;
-  width: 1.35rem;
-  height: 1.35rem;
+  width: 1.5rem;
+  height: 1.5rem;
 }
 
 .project-note {
@@ -1201,6 +1201,17 @@ main {
 }
 
 .footer-social-link:hover .footer-icon-malt {
+  border-color: #f2f2f2;
+  background: #f2f2f2;
+}
+
+.footer-icon-github {
+  border-color: #ffffff;
+  color: #181717;
+  background: #ffffff;
+}
+
+.footer-social-link:hover .footer-icon-github {
   border-color: #f2f2f2;
   background: #f2f2f2;
 }

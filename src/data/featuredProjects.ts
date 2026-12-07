@@ -37,6 +37,7 @@ export const featuredProjects: FeaturedProject[] = [
     previewUrl:
       "https://res.cloudinary.com/db7i9febj/video/upload/v1794948903/wallDownn11_o0tluq.webm",
     previewTitle: "Street Wall project preview video",
+    githubUrl: "https://github.com/MadarcSport/street-wall-1",
   },
   {
     title: "Broken Computer",
@@ -50,5 +51,6 @@ export const featuredProjects: FeaturedProject[] = [
     previewUrl:
       "https://res.cloudinary.com/db7i9febj/video/upload/v1794905595/cubeDemo01_1_1_x1od7w.webm",
     previewTitle: "Broken Computer cube preview video",
+    githubUrl: "https://github.com/MadarcSport/broken-computer",
   },
 ];

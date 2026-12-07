@@ -129,9 +129,13 @@ function App() {
         {/* <h1>Marc TOUBIA</h1> */}
         <p>Where ideas take shape</p>
         <h2>
+          Creative Studio, <br />
+          React, interactive 3D websites, <br />& Branding visuals.
+        </h2>
+        {/* <h2>
           React development, <br />
           interactive 3D to create websites, <br />& ecommerce visuals.
-        </h2>
+        </h2> */}
       </header>
 
       <div className="video-banner">
